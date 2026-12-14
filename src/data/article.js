@@ -2514,7 +2514,7 @@ As we live by Scripture, we live according to the script: God in heaven is the P
         image: "/path.jpg",
         date: "November 9, 2026",
         readTime: "5 min read",
-        category: "Inner Alignment",
+        category: "Self Development",
         author: "Chizzy",
         excerpt: "Sometimes, the greatest obstacle to learning is the belief that we already know enough. We mistake confidence for wisdom and familiarity for understanding, becoming so convinced of our own knowledge that we stop listening, questioning, and growing. The truth is, knowing better begins with accepting that we might not know as much as we think.",
         content: [
@@ -2573,6 +2573,80 @@ Surrender, therefore, isn't about losing the ability to make decisions for ourse
 And maybe that's why we must learn to let go of the constant need to figure everything out ourselves and allow God to lead us.
 
 After all, what if the very thing we keep insisting is best for us is only the best we can imagine?`
+            }
+        ]
+    },
+    {
+        id: 47,
+        slug: "orlu-after-the-storm",
+        title: "Orlu: After the Storm",
+        image: "/fire-2.jpeg",
+        date: "December 10, 2026",
+        readTime: "7 min read",
+        video: "/public/videos/first-video.mp4",
+        category: "Documentary",
+        author: "Chizzy",
+        excerpt: "Orlu, a town in Imo State, Nigeria, was once a place of peace and prosperity. However, it faced a devastating storm that left the community in ruins. This article explores the aftermath of the storm, the resilience of the people of Orlu, and the lessons learned from their experiences. It highlights the importance of community support, faith, and determination in overcoming adversity and rebuilding lives.",
+        content: [
+            {
+                type: "paragraph",
+                text: `Bam... Bam... Bam... A loud blast shakes the ground. The peaceful afternoon in the village market ends in a second. Zinc roofs rattle, and the earth vibrates under everyone's feet.
+
+Thick black smoke rises into the sky, blocking out the sun. Dust and the sharp smell of gunpowder fill the air. In one moment, a busy market turns into a place of terror.`
+            },
+            {
+                type: "paragraph",
+                text: `People run in every direction. Baskets of fresh tomatoes, yams, and wrappers are stepped on as traders leave everything behind to save their lives. Some people lie flat on the red ground, pressing their faces into the dirt and covering their heads as bullets fly over them. Mothers hold their children tight to their chests, hiding behind concrete tables and metal doors, praying to stay safe.
+
+A bomb has been thrown into the market, leaving destruction in its wake and disrupting the lives of people who had come to trade and earn a living.`
+            },
+            {
+                type: "image",
+                src: "/fire-3.jpeg"
+            },
+            {
+                type: "paragraph",
+                text: `
+This was Orlu. A town once filled with fear, the loud cries of women, weeping children, and empty streets. From the unknown gunmen attacks that followed the late 2020 End SARS protests, through the difficult years of 2021 and 2022, down to the reported 2024 village market bomb blast, Orlu went through deep pain. For years, once night came, people locked their doors early and prayed to see the morning.`
+            },
+            {
+                type: "image",
+                src: "/fire-2.jpeg"
+            },
+            {
+                type: "paragraph",
+                text: `
+It is 9:00 p.m., and the streets of Orlu are busy and bright. Car lights shine along the roads. The sound of motorcycles mixes with the voices of people roasting corn and plantains under yellow street bulbs. Children laugh and play near the road, while adults walk home slowly, relaxed and unafraid of the dark.
+
+The air no longer carries the atmosphere of fear. It smells of roasted food and cool night air. The streets are gradually finding their rhythm again. Where fear once dictated how people lived, ordinary life is finding room to flourish.`
+            },
+            {
+                type: "video",
+                src: "/videos/first-video.mp4",
+            },
+            {
+                type: "paragraph",
+                text: `Today, Orlu tells a different story.
+
+Hello, I'm Joan, and welcome to my world.
+
+When you look at Orlu—a town that was once full of trouble—you are also looking at a picture of our own lives.
+
+We all go through hard times when nothing seems to work. Moments when rain falls and there is no roof to cover us, when we cry every day, and when it feels like all hope is lost.`
+            },
+            {
+                type: "video",
+                src: "/videos/second-video.mp4",
+            },
+            {
+                type: "paragraph",
+                text: `I am here to remind you that if a town that once experienced so much fear can begin to reclaim its everyday life, your story can change, too.
+
+If there is anything Orlu reminds us of, it is that the present does not have to resemble the past. What once seemed impossible can become our everyday reality. And perhaps, Nigeria's story can change, too.
+
+Let us not lose trust, and let us not lose hope.
+
+A hundred days in trouble does not mean forever in trouble.`
             }
         ]
     }
