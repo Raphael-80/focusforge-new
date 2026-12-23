@@ -2649,5 +2649,43 @@ Let us not lose trust, and let us not lose hope.
 A hundred days in trouble does not mean forever in trouble.`
             }
         ]
+    },
+    {
+        id: 48,
+        slug: "walking-with-god",
+        title: "Walking with God",
+        image: "/Jesus3.jpg",
+        date: "December 19, 2026",
+        readTime: "3 min read",
+        category: "Inner Alignment",
+        author: "Chizzy",
+        excerpt: "Understanding the journey of faith and trust in God.",
+        content: [
+            {
+                type: "paragraph",
+                text: `Walking with God is like a blind spot. You're expected to stay calm and still in the storm.
+But yet, the storm is neither calm nor still.
+Why are we asked to stay calm?
+
+All because there is an expected end, and our expectations can never be cut short. NEVER!!!
+But still, trusting God and following Him is like being blind and letting someone lead you. But yet, you can see what's around you, but can't see what's ahead.`
+            },
+            {
+                type: "paragraph",
+                text: `And that's the most painful part, because we humans were wired to be moved by what we see, either negatively or positively.
+
+But what makes faith, faith?
+
+When we have an assurance of what we hope for and evidence of what we don't see.`
+            },
+            {
+                type: "paragraph",
+                text: `As contradictory as it sounds, FAITH is the only burden we're expected to carry.
+We're not expected to carry the worries, the uncertainties or the weight of not knowing what lies ahead. We're only expected to carry faith.
+
+And perhaps this is what Jesus meant when He said:
+"For my yoke is easy, and my burden is light." — Matthew 11:30 (KJV)`
+            }
+        ]
     }
 ]
